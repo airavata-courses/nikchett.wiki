@@ -3,7 +3,7 @@ The submission can be found in /airavata-courses/nikchett/Assignment1
 
 Set up details:
 1. Download the node.js installation from - https://nodejs.org/en/ . 
-- Later install express.js -https://www.tutorialspoint.com/expressjs/expressjs_environment.htm
+- Later install express.js - https://www.tutorialspoint.com/expressjs/expressjs_environment.htm
 - Navigate to the NodeUI, NodeAPI, Gateway Folders  on the terminal . Each folder has a index.js. 
 - Use the -- node index.js command to get the servers started.
 
