@@ -14,6 +14,8 @@ Navigate to the Flask folder. Hit command python hello.py
 Navigate to the SpringBoot/JavaApi/target folder on the terminal. 
 Use the command -- java -jar JavaApi-0.0.1-SNAPSHOT.jar
 
+4.  Download the Rabbit-MQ server. Start the server.
+
 The client files are in NodeUI which is configured to port - 3002. The API Gateway (Gateway) and One of the micro service (Folder : NodeAPI ) is implemented using Node JS. Flask and SpringBoot folders in the repository contain implementation of 2 micro services.
 
 The home page is hit via the Node.js server using url http://localhost:3002/ The login page is loaded.
