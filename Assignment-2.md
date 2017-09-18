@@ -4,12 +4,16 @@ The assignment has the following components -
 2. The services which includes the ui, gateway and micro services are dockerized and deployed on JetStream.
 3. The build and deployment on the JetStream is automated using Jenkins.
 
-URL : http://129.114.104.31:3002/ - Test the website.
+URL : [http://129.114.104.31:3002/](http://129.114.104.31:3002/) - Test the website.
 
 Set up -> 
 
-Jenkins setup for ui- http://129.114.104.31:8080/
-Jenkins setup for gateway and microservices - http://129.114.104.62:8080/
+The project contains different branches for different components as follows
+
+1. */ui - Jenkins project ui on http://129.114.104.31:8080/
+2. */microservice - Jenkins project nodeapi on http://129.114.104.62:8080/
+3. */microservice1 - Jenkins project pythonapi on http://129.114.104.62:8080/
+4. */gateway -  Jenkins project gateway on http://129.114.104.62:8080/
 
 Local set up testing --
 
