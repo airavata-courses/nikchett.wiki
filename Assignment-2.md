@@ -35,6 +35,7 @@ Local set up testing --
 - $ docker pull nikchett/msflask
 - $ docker run -p 5000:5000 --link hey-rabbit:rabbithost nikchett/msflask
        
-
+Issues faced:
+When trying to redeploy a docker image using the jenkins, the build fails with the port already in use error. Will try to resolve this asap. 
 
 
