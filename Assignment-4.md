@@ -30,3 +30,5 @@ Apache Maven , Eclipse , RabbitMq
 Use the NotificationManager as the directory. 
 In the Notification-API run the client.java and server.java files. 
 Verify if the mail is sent to  username - demosga123@gmail.com password - sgauser123
+
+link to the latest commit -https://github.com/nikchett/airavata/commit/75dfe83a0da174a9f02edeeea2adc1bfa9423eb3
