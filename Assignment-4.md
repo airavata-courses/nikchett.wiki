@@ -18,7 +18,7 @@ org.apache.airavata.allocation.manager.notification.api - The request is exchang
 org.apache.airavata.allocation.manager.notification.receiver -  The request is exchanged using RabbitMq (This will be worked on in the future.)
 The request is communicated using RabbitMq.
 
-*The Request Processor Module  - (Notification-Authenticator) interacts with the database to find the details of the request fetches the details of the users, admin or reviewers associated with the request sends the mailing list to the Email Sender Module.The interaction with the database is using Thrift RPC. The models and the service interfaces are created using Thrift.
+*The Request Processor Module  - (Notificafication-Authenticator) interacts with the database to find the details of the request fetches the details of the users, admin or reviewers associated with the request sends the mailing list to the Email Sender Module.The interaction with the database is using Thrift RPC. The models and the service interfaces are created using Thrift.
 
 * The Email Sender Module (Notification-Sender) will send the emails to the authorized receivers. Currently its displaying a static string. The module will use Apache Commons to send emails and this module is currently being worked on to implement email sending mechanisms similar to Apache Airavata's email sending system.
 
