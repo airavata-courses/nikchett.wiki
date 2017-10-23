@@ -24,7 +24,17 @@ The request is communicated using RabbitMq.
 
 To set up - refer to pull request - https://github.com/apache/airavata/pull/125/files
 
+Link to the latest commit for source files - https://github.com/nikchett/airavata/commit/6dcf486e9f6a5537ca066bef05b3ec44e330e1f6
+
 **For set up you will need the following installed:**
 **Apache Maven , Eclipse , RabbitMq, Thrift**
+
+Steps for running -
+* Checkout the allocation-manager in the forked repository. Go to modules -> allocation-notification-manager
+* - Import the Notification-Manager project in the allocation-notification-manager as a Existing Maven project in eclipse.
+* To run the project, go the org.apache.airavata.allocation.manager.notification.receiver package in the Notification-Receiver module. 
+* Currently the sender and receiver files are in one location which will be changed later. Run the NotificationSender.java and NotificationReceiver.java programs.
+
+
 
 
