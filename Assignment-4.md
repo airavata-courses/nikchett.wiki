@@ -11,7 +11,7 @@ Notify updates of the requests to the users.
 Example: A user puts in a new request. The request is sent to the Notification Module. The Request Processer will fetch the admin details and send email to the Admin. Once the admin , sets the review process, the notification module will check for the reviewer details and will notify the reviewers.
 
 Things done so far : 
-* Multi module maven project with the following components.
+* Multi module maven project with the following components. Notification-Manager Project ( Branch allocation-manager- Go to modules -> allocation-notification-manager)
 The API Module (Notification-Receiver) accepts and forwards the request to the Request Processor.
 The source folder contains two packages:
 org.apache.airavata.allocation.manager.notification.api - The request is exchanged using Apache Thrift
